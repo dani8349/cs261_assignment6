@@ -3,7 +3,7 @@
 # Course: CS261 - Data Structures
 # Assignment: 6
 # Due Date: 3/12/2026
-# Description:
+# Description: Implementation of a Hash Map using Separate Chaining for collision resolution.
 
 
 from a6_include import (DynamicArray, LinkedList,
